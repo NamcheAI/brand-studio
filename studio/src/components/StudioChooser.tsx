@@ -1,4 +1,5 @@
 import { BRAND, WORKSPACES } from '../lib/brand';
+import AppCredits from './AppCredits';
 
 /**
  * The fork in the road: 2D marks, 3D objects and image studies are different
@@ -33,6 +34,7 @@ export default function StudioChooser() {
       <a href="/" className="text-xs text-muted-foreground no-underline hover:text-foreground hover:no-underline">
         ← The story of the mark
       </a>
+      <AppCredits className="w-full max-w-5xl justify-center" />
     </main>
   );
 }
