@@ -17,3 +17,18 @@ test('the Studio credits link the repository and original design collaborators',
   assert.match(html, /Ruhm etc\./);
   assert.match(html, /Original Studio by/);
 });
+
+test('the Studio credits link the English imprint and privacy pages on namche.ai', () => {
+  const html = renderToStaticMarkup(createElement(AppCredits));
+
+  const imprint = html.match(/<a[^>]*href="https:\/\/namche\.ai\/en\/imprint"[^>]*>([^<]*)<\/a>/);
+  assert.ok(imprint, 'the credits carry the imprint link');
+  assert.equal(imprint![1], 'Imprint');
+  const privacy = html.match(/<a[^>]*href="https:\/\/namche\.ai\/en\/privacy"[^>]*>([^<]*)<\/a>/);
+  assert.ok(privacy, 'the credits carry the privacy link');
+  assert.equal(privacy![1], 'Privacy');
+
+  // Links are separated by a bar, never a middle dot.
+  assert.doesNotMatch(html, /·/);
+  assert.match(html, /<span aria-hidden="true">\|<\/span>/);
+});

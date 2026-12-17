@@ -19,6 +19,17 @@ export const BRAND_RESOURCES = {
   label: 'Brand resources on namche.ai',
 } as const;
 
+/**
+ * The company's legal pages, kept centrally on namche.ai. Austrian law
+ * (§ 5 ECG, § 25 MedienG) wants the imprint reachable from every public page,
+ * so AppCredits renders these on every Studio surface. English only, like the
+ * rest of the Studio.
+ */
+export const LEGAL_LINKS = [
+  { href: 'https://namche.ai/en/imprint', label: 'Imprint' },
+  { href: 'https://namche.ai/en/privacy', label: 'Privacy' },
+] as const;
+
 export type WorkspaceId = 'mark' | 'object' | 'images' | 'library';
 
 export type Workspace = {

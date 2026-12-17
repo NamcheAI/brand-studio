@@ -7,6 +7,7 @@ import { Input } from './ui/input';
 import { Segmented } from './toolbar/segmented';
 import { SelectField } from './toolbar/fields';
 import { StudioAppBar } from './shell/StudioAppBar';
+import AppCredits from './AppCredits';
 
 type Page = { studies: ImageStudy[]; hasMore: boolean };
 type StudioFilter = '' | 'images' | 'object';
@@ -311,6 +312,7 @@ export default function AssetLibrary() {
           </section>
         )}
       </div>
+      <AppCredits className="mt-0 px-5 sm:px-8" />
     </main>
   );
 }
