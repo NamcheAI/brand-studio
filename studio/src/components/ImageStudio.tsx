@@ -11,6 +11,7 @@ import { Textarea } from './ui/textarea';
 import { Disclosure, Expert } from './toolbar/disclosure';
 import { SelectField } from './toolbar/fields';
 import { StudioAppBar } from './shell/StudioAppBar';
+import AppCredits from './AppCredits';
 import { imageStyles, type ImageVariant, type ImageStudy, type ImageStudioRequest } from '../../lib/image-studio-contract';
 import { AI_RENDER_SIZES, type AIRenderSize, type AIRenderQuality } from '../../lib/ai-render-contract';
 
@@ -292,6 +293,7 @@ export default function ImageStudio() {
           />
         </section>
       </div>
+      <AppCredits className="mt-0 px-5 sm:px-8" />
     </main>
   );
 }
