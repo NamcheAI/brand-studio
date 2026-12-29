@@ -51,11 +51,11 @@
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",
     "@types/react": "^19.2.17",
-    "@types/three": "^0.187.0",
-    "oxlint": "^1.98.0",
+    "@types/three": "^0.188.0",
+    "oxlint": "^1.99.0",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
-    "three": "^0.187.0",
+    "three": "^0.188.0",
     "typescript": "~6.0.2"
   }
 }
